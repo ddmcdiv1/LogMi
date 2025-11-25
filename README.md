@@ -1,2 +1,2 @@
 # LogMi
-SIEM SAAS Product
+SIEM SAAS Product for fun
